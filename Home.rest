@@ -1,0 +1,11 @@
+Welcome to the OthelloGame wiki!
+================================
+
+`Cahier des charges`_
+--------------------
+
+
+.. Bibliographie
+
+.. _Install process: https://github.com/73VW/OthelloGame/wiki/Cahier-des-charges
+
